@@ -4,7 +4,7 @@ Proyecto académico de Interacción Humano-Computadora (2026). PromoPY centraliz
 
 **Integrantes:** Facundo Garay, Camila Grahl y Braian Miete.
 
-- Portafolio (URL prevista, pendiente de publicación): https://facu18xk.github.io/promopy-hci/
+- Portafolio: https://facu18xk.github.io/promopy-hci/
 - Demo navegable: https://ai.studio/apps/e5ac7e49-6183-48ce-bb02-5162cad50c8e?fullscreenApplet=true
 - Vista local del portafolio: [index.html](index.html).
 
